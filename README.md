@@ -2,7 +2,7 @@
 
 An analysis of 15,000 e-commerce orders (2023–2024) using Excel and Power BI.
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Project Overview
 The goal is to understand how sales and profit vary by time, product category, state and payment mode.
